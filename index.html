@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>StudentHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>StudentHub</h2>
+    <div>
+        <a href="#" onclick="showPage('home')">Home</a>
+        <a href="#" onclick="showPage('about')">About</a>
+        <a href="#" onclick="showPage('registration')">Registration</a>
+        <a href="#" onclick="showPage('dashboard')">Dashboard</a>
+        <a href="#" onclick="showPage('events')">Events</a>
+    </div>
+</nav>
+
+<section id="home" class="page">
+    <div class="hero">
+        <h1>Welcome to StudentHub</h1>
+        <p>A simple responsive student portal</p>
+        <button onclick="showPage('registration')">Get Started</button>
+    </div>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Learn</h3>
+            <p>Access learning resources.</p>
+        </div>
+        <div class="card">
+            <h3>Events</h3>
+            <p>Explore college events.</p>
+        </div>
+        <div class="card">
+            <h3>Dashboard</h3>
+            <p>Manage student activities.</p>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="page">
+    <h1>About StudentHub</h1>
+    <p>StudentHub helps students manage learning, events and activities.</p>
+
+    <div class="flex">
+        <div class="card">
+            <h3>Easy to Use</h3>
+            <p>Simple and user-friendly interface.</p>
+        </div>
+        <div class="card">
+            <h3>Responsive</h3>
+            <p>Works on mobile, tablet and desktop.</p>
+        </div>
+    </div>
+</section>
+
+<section id="registration" class="page">
+    <h1>Student Registration</h1>
+
+    <form onsubmit="register(event)">
+        <input type="text" placeholder="Enter Name" required>
+        <input type="email" placeholder="Enter Email" required>
+        <input type="text" placeholder="Enter Course" required>
+        <button type="submit">Register</button>
+    </form>
+</section>
+
+<section id="dashboard" class="page">
+    <h1>Student Dashboard</h1>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Courses</h3>
+            <p>5 Active Courses</p>
+        </div>
+        <div class="card">
+            <h3>Events</h3>
+            <p>3 Upcoming Events</p>
+        </div>
+        <div class="card">
+            <h3>Attendance</h3>
+            <p>85%</p>
+        </div>
+    </div>
+</section>
+
+<section id="events" class="page">
+    <h1>Upcoming Events</h1>
+
+    <div class="grid">
+        <div class="card">
+            <h3>Tech Fest</h3>
+            <p>20 August 2026</p>
+        </div>
+        <div class="card">
+            <h3>Sports Day</h3>
+            <p>25 August 2026</p>
+        </div>
+        <div class="card">
+            <h3>Cultural Fest</h3>
+            <p>30 August 2026</p>
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
